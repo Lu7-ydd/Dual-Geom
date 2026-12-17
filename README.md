@@ -1,0 +1,1 @@
+A useful tool to find out the cell (hierarchical) identities (including stable/transitional states) and gene-gene correlated/anti-correlated (hierarchical) patterns in a simplex/cone dual-geometric angle.
